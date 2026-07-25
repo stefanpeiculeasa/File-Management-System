@@ -1,0 +1,46 @@
+# Compiled Object Files
+*.o
+*.obj
+*.elf
+
+# Executables
+unidimensional
+bidimensional
+*.exe
+*.out
+*.app
+
+# Assembly Listings
+*.lst
+*.list
+
+# Core dumps
+core
+core.*
+
+# Editor backups
+*~
+*.swp
+*.swo
+*.swn
+.DS_Store
+
+# IDE/Editor directories
+.vscode/
+.idea/
+*.sublime-*
+
+# Test output files
+output*.txt
+test_output/
+
+# Debugging files
+*.dSYM/
+*.su
+*.gch
+*.pch
+
+# Temporary files
+tmp/
+temp/
+*.tmp
